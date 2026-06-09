@@ -195,7 +195,7 @@
   .cal-dates{display:flex;flex-wrap:wrap;gap:7px;margin-bottom:18px}
   .cal-dates .cd{font-family:'Fraunces',serif;font-weight:600;font-size:13px;background:var(--bg-2);border:1.5px solid rgba(36,27,22,.25);padding:4px 10px;border-radius:20px}
   .cal-opts{display:flex;flex-direction:column;gap:9px}
-  .copt{display:flex;align-items:center;gap:12px;width:100%;text-align:left;background:var(--bg);border:2px solid var(--ink);border-radius:5px;
+  .copt{display:flex;align-items:center;gap:12px;width:100%;text-align:left;background:var(--bg);border:2px solid var(--ink);border-radius:5px;text-decoration:none;
     padding:13px 16px;font-family:'Archivo';font-weight:600;font-size:14.5px;color:var(--ink);cursor:pointer;transition:background .12s,transform .1s}
   .copt:hover{background:var(--mustard)}
   .copt:active{transform:translateY(1px)}
@@ -204,7 +204,7 @@
   .copt .ci{font-size:18px;width:22px;text-align:center}
   .gsub{font-size:12px;color:var(--ink-soft);margin:6px 2px 2px}
   .gchips{display:flex;flex-wrap:wrap;gap:8px}
-  .chip{font-family:'Archivo';font-weight:600;font-size:12.5px;background:var(--bg);border:2px solid var(--ink);border-radius:20px;padding:7px 13px;cursor:pointer;transition:background .12s}
+  .chip{font-family:'Archivo';font-weight:600;font-size:12.5px;background:var(--bg);border:2px solid var(--ink);border-radius:20px;padding:7px 13px;cursor:pointer;transition:background .12s;text-decoration:none;color:var(--ink)}
   .chip:hover{background:var(--mustard)}
   .cal-foot{font-size:11.5px;color:var(--ink-soft);margin-top:16px;text-align:center;line-height:1.45}
 
@@ -236,7 +236,7 @@
     .nav-links{display:flex;flex-wrap:nowrap;justify-content:space-between;gap:0;width:100%}
     .nav-links .full{display:none}
     .nav-links .short{display:inline}
-    .topnav a{font-size:clamp(10.5px,3vw,13px);letter-spacing:.02em;padding:9px 0;white-space:nowrap}
+    .topnav a{font-size:clamp(9.5px,2.9vw,12.5px);letter-spacing:.02em;padding:8px 6px;white-space:nowrap}
   }
 </style>
 </head>
@@ -409,7 +409,7 @@
       <p class="src">TOPIK in India is administered by the Korean Education Centre (KEC) India. Registration opens on <a class="link" href="https://www.kectopikindia.org" target="_blank" rel="noopener">kectopikindia.org</a> roughly 2 to 3 months before each exam, so always confirm exact dates there. Past dates shown are accurate. Registration dates for upcoming exams are estimates until officially announced.</p>
       <a class="fcta" href="https://chat.whatsapp.com/Fh99raksdjo2NndDPz2RK3" target="_blank" rel="noopener">Join the Korean Study Network on WhatsApp →</a>
       <div class="foot-follow"><a href="https://www.instagram.com/koreanstudynetwork/" target="_blank" rel="noopener">Follow @koreanstudynetwork</a></div>
-      <p class="made">made for learners ✦</p>
+      <p class="made">made for k-learners ✦</p>
     </div>
   </footer>
 
@@ -469,23 +469,37 @@ function resultDesc(e){
   return `TOPIK ${e.no}: Result Day\n\nHOW TO CHECK YOUR SCORE:\n1. Visit ${SITE}\n2. Switch site language to English if Korean is hard.\n3. Click 성적확인 (Check Your Score) on the homepage.\n4. Enter exam type, test session, registration number and DOB, then Search.\n5. Click 증명서출력 (Print Certificate) to download your official PDF.\n\nTIPS:\n• Use a laptop or PC, mobile may break the page.\n• Be patient, the site can crash from heavy traffic.\n• If it will not load, try late at night or the next day.`;
 }
 
+/* short versions for Google/Outlook URLs (long URLs fail on mobile) */
+function regShortConfirmed(e){
+  return `Register online at kectopikindia.org. ${e.reg.window}. Fees: 1200 (TOPIK I) / 1500 (TOPIK II) / 2500 (both). Full checklist on the Korean Study Network TOPIK page. Venue(s): ${e.venues}.`;
+}
+function regShortEstimate(e){
+  return `Reminder to CHECK if TOPIK ${e.no} registration has opened. Not announced yet (${e.reg.expect}). Watch kectopikindia.org and @kecindia on Instagram. Venue(s): ${e.venues}.`;
+}
+function examShort(e){
+  return `TOPIK ${e.no} exam day. Venue(s): ${e.venues}. Bring your ID and admission card, arrive at least 30 min early. Result around ${fmt(e.resultDate)}.`;
+}
+function resultShort(e){
+  return `TOPIK ${e.no} result. Check your score at topik.go.kr (Check Your Score). Use a laptop, the site can be slow on result day.`;
+}
+
 function regEvents(e){
   if(e.reg.status==="confirmed"){
     return [{ _kind:"reg", title:`TOPIK ${e.no} · Registration opens`, date:e.reg.open,
-              desc:regDescConfirmed(e), loc:"Online · kectopikindia.org" }];
+              desc:regDescConfirmed(e), short:regShortConfirmed(e), loc:"Online · kectopikindia.org" }];
   }
   const n=e.reg.reminders.length;
   return e.reg.reminders.map((d,i)=>({
     _kind:"reg",
     title:`TOPIK ${e.no} · Check if registration opened (${i+1}/${n})`,
-    date:d, desc:regDescEstimate(e), loc:"Check kectopikindia.org & @kecindia"
+    date:d, desc:regDescEstimate(e), short:regShortEstimate(e), loc:"Check kectopikindia.org & @kecindia"
   }));
 }
 function eventsFor(e){
   return [
     ...regEvents(e),
-    { _kind:"exam",   title:`TOPIK ${e.no} · Exam Day`,   date:e.examDate,   desc:examDesc(e),   loc:e.venues },
-    { _kind:"result", title:`TOPIK ${e.no} · Result Out`, date:e.resultDate, desc:resultDesc(e), loc:"Online · topik.go.kr" }
+    { _kind:"exam",   title:`TOPIK ${e.no} · Exam Day`,   date:e.examDate,   desc:examDesc(e),   short:examShort(e),   loc:e.venues },
+    { _kind:"result", title:`TOPIK ${e.no} · Result Out`, date:e.resultDate, desc:resultDesc(e), short:resultShort(e), loc:"Online · topik.go.kr" }
   ];
 }
 
@@ -496,13 +510,14 @@ function nextDay(iso){const d=new Date(iso+"T00:00:00");d.setDate(d.getDate()+1)
 function isPast(iso){return new Date(iso+"T23:59:59") < new Date();}
 
 function gcalUrl(ev){
-  const p=new URLSearchParams({action:"TEMPLATE",text:ev.title,dates:`${ymd(ev.date)}/${nextDay(ev.date)}`,details:ev.desc,location:ev.loc});
+  const p=new URLSearchParams({action:"TEMPLATE",text:ev.title,dates:`${ymd(ev.date)}/${nextDay(ev.date)}`,details:(ev.short||ev.desc),location:ev.loc});
   return "https://calendar.google.com/calendar/render?"+p.toString();
 }
 function outlookUrl(ev){
-  const p=new URLSearchParams({path:"/calendar/action/compose",rru:"addevent",subject:ev.title,startdt:ev.date,enddt:ev.date,allday:"true",body:ev.desc,location:ev.loc});
+  const p=new URLSearchParams({path:"/calendar/action/compose",rru:"addevent",subject:ev.title,startdt:ev.date,enddt:ev.date,allday:"true",body:(ev.short||ev.desc),location:ev.loc});
   return "https://outlook.live.com/calendar/0/deeplink/compose?"+p.toString();
 }
+function attr(u){return u.replace(/&/g,'&amp;').replace(/"/g,'&quot;');}
 function icsEscape(s){return String(s).replace(/\\/g,"\\\\").replace(/;/g,"\\;").replace(/,/g,"\\,").replace(/\r?\n/g,"\\n");}
 function icsEvent(ev){
   const uid = ev.title.replace(/[^a-z0-9]/gi,"").toLowerCase()+"-"+ymd(ev.date)+"@koreanstudynetwork";
@@ -545,17 +560,18 @@ function renderCal(){
   } else {
     dd.innerHTML=c.events.map(e=>`<span class="cd">${fmt(e.date)}</span>`).join('');
     if(c.events.length===1){
+      const e0=c.events[0];
       opts.innerHTML=
-        `<button class="copt" onclick="window.open(gcalUrl(CAL_CUR.events[0]),'_blank');toastClose('Opening Google Calendar')"><span class="ci">📅</span><span>Google Calendar</span></button>`+
-        `<button class="copt" onclick="calDownload()"><span class="ci"></span><span>Apple Calendar</span></button>`+
-        `<button class="copt" onclick="window.open(outlookUrl(CAL_CUR.events[0]),'_blank');toastClose('Opening Outlook')"><span class="ci">📧</span><span>Outlook</span></button>`+
+        `<a class="copt primary" href="${attr(gcalUrl(e0))}" target="_blank" rel="noopener" onclick="afterPick()"><span class="ci">📅</span><span>Google Calendar</span></a>`+
+        `<a class="copt" href="${attr(outlookUrl(e0))}" target="_blank" rel="noopener" onclick="afterPick()"><span class="ci">📧</span><span>Outlook</span></a>`+
+        `<button class="copt" onclick="calDownload()"><span class="ci">🍎</span><span>Apple Calendar</span></button>`+
         `<button class="copt" onclick="calDownload()"><span class="ci">⬇️</span><span>Download .ics file</span></button>`;
-      foot.textContent="On a phone, the Apple Calendar option opens your default calendar app directly.";
+      foot.textContent="Google and Outlook open straight in your calendar. Apple and .ics download a file you then open in your calendar app.";
     } else {
       opts.innerHTML=
-        `<button class="copt primary" onclick="calDownload()"><span class="ci">🔔</span><span>Add all ${c.events.length} reminders</span></button>`+
-        `<div class="gsub">Or add to Google one by one:</div>`+
-        `<div class="gchips">`+c.events.map((e,i)=>`<button class="chip" onclick="window.open(gcalUrl(CAL_CUR.events[${i}]),'_blank')">${fmt(e.date)}</button>`).join('')+`</div>`;
+        `<button class="copt primary" onclick="calDownload()"><span class="ci">🔔</span><span>Add all ${c.events.length} reminders (.ics)</span></button>`+
+        `<div class="gsub">Or add to Google Calendar one by one:</div>`+
+        `<div class="gchips">`+c.events.map(e=>`<a class="chip" href="${attr(gcalUrl(e))}" target="_blank" rel="noopener" onclick="afterPick()">${fmt(e.date)}</a>`).join('')+`</div>`;
       foot.textContent="These are reminders to check the portal, since the exact dates are not announced yet.";
     }
   }
@@ -563,6 +579,7 @@ function renderCal(){
   document.body.style.overflow='hidden';
 }
 function calDownload(){ downloadICS(CAL_CUR.events,'topik-'+CAL_CUR.slug+'.ics'); closeCal(); }
+function afterPick(){ showToast('Opening your calendar…'); closeCal(); }
 function closeCal(){ document.getElementById('calModal').classList.remove('show'); document.body.style.overflow=''; }
 function toastClose(m){ showToast(m); closeCal(); }
 document.addEventListener('keydown',e=>{ if(e.key==='Escape') closeCal(); });
