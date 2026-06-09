@@ -1,0 +1,395 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Korean Study Network//TOPIK 2026 India//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:TOPIK 2026 (India)
+X-WR-CALDESC:Registration, exam and result dates for TOPIK in India, by Korean Study Network
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:topik105registrationopens-20260129@koreanstudynetwork
+DTSTAMP:20260609T055109Z
+DTSTART;VALUE=DATE:20260129
+DTEND;VALUE=DATE:20260130
+SUMMARY:TOPIK 105 - Registration opens
+DESCRIPTION:TOPIK 105: Registration\n\nRegister online at: https://www.ke
+ ctopikindia.org\nRegistration opened 29 Jan 2026\nFees: 1200 (TOPIK I)\,
+  1500 (TOPIK II)\, 2500 (both)\n\nWHAT YOU NEED:\n- Email\n- Name (as wr
+ itten in ID proof)\n- Name in Korean (Hangeul)\n- Gender\n- Nationality\
+ n- Date of birth (YYYYMMDD)\n- Date of birth (in words)\n- First languag
+ e\n- Permanent address\n- Postal code\n- Contact number (mobile)\n- Emer
+ gency contact\n- Current photograph (under 200KB)\n- Identity proof (und
+ er 200KB)\n- Signature (100KB)\n- Disability certificate (if any)\n\nRem
+ inders:\n- Photo and ID proof under 200KB\, signature under 100KB.\n- Su
+ bmit only once with accurate details.\n- Pay only after you receive a co
+ nfirmation email\, never before.\n\nVenue(s): Delhi\, Bengaluru\, Manipu
+ r & Pune
+LOCATION:Online - kectopikindia.org
+BEGIN:VALARM
+TRIGGER:-P2D
+ACTION:DISPLAY
+DESCRIPTION:Reminder: TOPIK 105 - Registration opens
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:topik105examday-20260412@koreanstudynetwork
+DTSTAMP:20260609T055109Z
+DTSTART;VALUE=DATE:20260412
+DTEND;VALUE=DATE:20260413
+SUMMARY:TOPIK 105 - Exam Day
+DESCRIPTION:TOPIK 105: Exam Day\n\nVenue(s): Delhi\, Bengaluru\, Manipur 
+ & Pune\nBring your ID proof and admission or test card. Arrive at least 
+ 30 min early.\n\nResult expected: 29 May 2026
+LOCATION:Delhi\, Bengaluru\, Manipur & Pune
+BEGIN:VALARM
+TRIGGER:-P2D
+ACTION:DISPLAY
+DESCRIPTION:Reminder: TOPIK 105 - Exam Day
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:topik105resultout-20260529@koreanstudynetwork
+DTSTAMP:20260609T055109Z
+DTSTART;VALUE=DATE:20260529
+DTEND;VALUE=DATE:20260530
+SUMMARY:TOPIK 105 - Result Out
+DESCRIPTION:TOPIK 105: Result Day\n\nHOW TO CHECK YOUR SCORE:\n1. Visit h
+ ttps://www.topik.go.kr/TWMAIN/TWMAIN0010.do\n2. Switch site language to 
+ English if Korean is hard.\n3. Click Check Your Score on the homepage.\n
+ 4. Enter exam type\, test session\, registration number and DOB\, then S
+ earch.\n5. Click Print Certificate to download your official PDF.\n\nTIP
+ S:\n- Use a laptop or PC\, mobile may break the page.\n- Be patient\, th
+ e site can crash from heavy traffic.\n- If it will not load\, try late a
+ t night or the next day.
+LOCATION:Online - topik.go.kr
+BEGIN:VALARM
+TRIGGER:-P2D
+ACTION:DISPLAY
+DESCRIPTION:Reminder: TOPIK 105 - Result Out
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:topik106registrationopens-20260211@koreanstudynetwork
+DTSTAMP:20260609T055109Z
+DTSTART;VALUE=DATE:20260211
+DTEND;VALUE=DATE:20260212
+SUMMARY:TOPIK 106 - Registration opens
+DESCRIPTION:TOPIK 106: Registration\n\nRegister online at: https://www.ke
+ ctopikindia.org\nRegistration opened 11 Feb 2026\nFees: 1200 (TOPIK I)\,
+  1500 (TOPIK II)\, 2500 (both)\n\nWHAT YOU NEED:\n- Email\n- Name (as wr
+ itten in ID proof)\n- Name in Korean (Hangeul)\n- Gender\n- Nationality\
+ n- Date of birth (YYYYMMDD)\n- Date of birth (in words)\n- First languag
+ e\n- Permanent address\n- Postal code\n- Contact number (mobile)\n- Emer
+ gency contact\n- Current photograph (under 200KB)\n- Identity proof (und
+ er 200KB)\n- Signature (100KB)\n- Disability certificate (if any)\n\nRem
+ inders:\n- Photo and ID proof under 200KB\, signature under 100KB.\n- Su
+ bmit only once with accurate details.\n- Pay only after you receive a co
+ nfirmation email\, never before.\n\nVenue(s): Chennai
+LOCATION:Online - kectopikindia.org
+BEGIN:VALARM
+TRIGGER:-P2D
+ACTION:DISPLAY
+DESCRIPTION:Reminder: TOPIK 106 - Registration opens
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:topik106examday-20260517@koreanstudynetwork
+DTSTAMP:20260609T055109Z
+DTSTART;VALUE=DATE:20260517
+DTEND;VALUE=DATE:20260518
+SUMMARY:TOPIK 106 - Exam Day
+DESCRIPTION:TOPIK 106: Exam Day\n\nVenue(s): Chennai\nBring your ID proof
+  and admission or test card. Arrive at least 30 min early.\n\nResult exp
+ ected: 25 Jun 2026
+LOCATION:Chennai
+BEGIN:VALARM
+TRIGGER:-P2D
+ACTION:DISPLAY
+DESCRIPTION:Reminder: TOPIK 106 - Exam Day
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:topik106resultout-20260625@koreanstudynetwork
+DTSTAMP:20260609T055109Z
+DTSTART;VALUE=DATE:20260625
+DTEND;VALUE=DATE:20260626
+SUMMARY:TOPIK 106 - Result Out
+DESCRIPTION:TOPIK 106: Result Day\n\nHOW TO CHECK YOUR SCORE:\n1. Visit h
+ ttps://www.topik.go.kr/TWMAIN/TWMAIN0010.do\n2. Switch site language to 
+ English if Korean is hard.\n3. Click Check Your Score on the homepage.\n
+ 4. Enter exam type\, test session\, registration number and DOB\, then S
+ earch.\n5. Click Print Certificate to download your official PDF.\n\nTIP
+ S:\n- Use a laptop or PC\, mobile may break the page.\n- Be patient\, th
+ e site can crash from heavy traffic.\n- If it will not load\, try late a
+ t night or the next day.
+LOCATION:Online - topik.go.kr
+BEGIN:VALARM
+TRIGGER:-P2D
+ACTION:DISPLAY
+DESCRIPTION:Reminder: TOPIK 106 - Result Out
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:topik107registrationopens-20260416@koreanstudynetwork
+DTSTAMP:20260609T055109Z
+DTSTART;VALUE=DATE:20260416
+DTEND;VALUE=DATE:20260417
+SUMMARY:TOPIK 107 - Registration opens
+DESCRIPTION:TOPIK 107: Registration\n\nRegister online at: https://www.ke
+ ctopikindia.org\nRegistration opened 16 Apr 2026 (16 to 18 Apr window)\n
+ Fees: 1200 (TOPIK I)\, 1500 (TOPIK II)\, 2500 (both)\n\nWHAT YOU NEED:\n
+ - Email\n- Name (as written in ID proof)\n- Name in Korean (Hangeul)\n- 
+ Gender\n- Nationality\n- Date of birth (YYYYMMDD)\n- Date of birth (in w
+ ords)\n- First language\n- Permanent address\n- Postal code\n- Contact n
+ umber (mobile)\n- Emergency contact\n- Current photograph (under 200KB)\
+ n- Identity proof (under 200KB)\n- Signature (100KB)\n- Disability certi
+ ficate (if any)\n\nReminders:\n- Photo and ID proof under 200KB\, signat
+ ure under 100KB.\n- Submit only once with accurate details.\n- Pay only 
+ after you receive a confirmation email\, never before.\n\nVenue(s): Delh
+ i & Bengaluru
+LOCATION:Online - kectopikindia.org
+BEGIN:VALARM
+TRIGGER:-P2D
+ACTION:DISPLAY
+DESCRIPTION:Reminder: TOPIK 107 - Registration opens
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:topik107examday-20260705@koreanstudynetwork
+DTSTAMP:20260609T055109Z
+DTSTART;VALUE=DATE:20260705
+DTEND;VALUE=DATE:20260706
+SUMMARY:TOPIK 107 - Exam Day
+DESCRIPTION:TOPIK 107: Exam Day\n\nVenue(s): Delhi & Bengaluru\nBring you
+ r ID proof and admission or test card. Arrive at least 30 min early.\n\n
+ Result expected: 13 Aug 2026
+LOCATION:Delhi & Bengaluru
+BEGIN:VALARM
+TRIGGER:-P2D
+ACTION:DISPLAY
+DESCRIPTION:Reminder: TOPIK 107 - Exam Day
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:topik107resultout-20260813@koreanstudynetwork
+DTSTAMP:20260609T055109Z
+DTSTART;VALUE=DATE:20260813
+DTEND;VALUE=DATE:20260814
+SUMMARY:TOPIK 107 - Result Out
+DESCRIPTION:TOPIK 107: Result Day\n\nHOW TO CHECK YOUR SCORE:\n1. Visit h
+ ttps://www.topik.go.kr/TWMAIN/TWMAIN0010.do\n2. Switch site language to 
+ English if Korean is hard.\n3. Click Check Your Score on the homepage.\n
+ 4. Enter exam type\, test session\, registration number and DOB\, then S
+ earch.\n5. Click Print Certificate to download your official PDF.\n\nTIP
+ S:\n- Use a laptop or PC\, mobile may break the page.\n- Be patient\, th
+ e site can crash from heavy traffic.\n- If it will not load\, try late a
+ t night or the next day.
+LOCATION:Online - topik.go.kr
+BEGIN:VALARM
+TRIGGER:-P2D
+ACTION:DISPLAY
+DESCRIPTION:Reminder: TOPIK 107 - Result Out
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:topik108checkifregistrationopened13-20260625@koreanstudynetwork
+DTSTAMP:20260609T055109Z
+DTSTART;VALUE=DATE:20260625
+DTEND;VALUE=DATE:20260626
+SUMMARY:TOPIK 108 - Check if registration opened (1/3)
+DESCRIPTION:(!) NOT OFFICIAL. This is a reminder to CHECK only.\n\nRegist
+ ration dates for TOPIK 108 have NOT been announced yet. This event is ju
+ st a prompt to check the portal:\nhttps://www.kectopikindia.org\nand the
+  official handle @kecindia on Instagram.\n\nBased on the 2026 sessions s
+ o far\, registration is expected late June to early August. It usually o
+ pens in a short window (often only a few days) about 2.5 to 3 months bef
+ ore the exam (18 Oct 2026). Confirm the real dates before relying on the
+ m.\n\nFees: 1200 / 1500 / 2500 (both)\nVenue(s): Pune
+LOCATION:Check kectopikindia.org & @kecindia
+BEGIN:VALARM
+TRIGGER:-P2D
+ACTION:DISPLAY
+DESCRIPTION:Reminder: TOPIK 108 - Check if registration opened (1/3)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:topik108checkifregistrationopened23-20260715@koreanstudynetwork
+DTSTAMP:20260609T055109Z
+DTSTART;VALUE=DATE:20260715
+DTEND;VALUE=DATE:20260716
+SUMMARY:TOPIK 108 - Check if registration opened (2/3)
+DESCRIPTION:(!) NOT OFFICIAL. This is a reminder to CHECK only.\n\nRegist
+ ration dates for TOPIK 108 have NOT been announced yet. This event is ju
+ st a prompt to check the portal:\nhttps://www.kectopikindia.org\nand the
+  official handle @kecindia on Instagram.\n\nBased on the 2026 sessions s
+ o far\, registration is expected late June to early August. It usually o
+ pens in a short window (often only a few days) about 2.5 to 3 months bef
+ ore the exam (18 Oct 2026). Confirm the real dates before relying on the
+ m.\n\nFees: 1200 / 1500 / 2500 (both)\nVenue(s): Pune
+LOCATION:Check kectopikindia.org & @kecindia
+BEGIN:VALARM
+TRIGGER:-P2D
+ACTION:DISPLAY
+DESCRIPTION:Reminder: TOPIK 108 - Check if registration opened (2/3)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:topik108checkifregistrationopened33-20260801@koreanstudynetwork
+DTSTAMP:20260609T055109Z
+DTSTART;VALUE=DATE:20260801
+DTEND;VALUE=DATE:20260802
+SUMMARY:TOPIK 108 - Check if registration opened (3/3)
+DESCRIPTION:(!) NOT OFFICIAL. This is a reminder to CHECK only.\n\nRegist
+ ration dates for TOPIK 108 have NOT been announced yet. This event is ju
+ st a prompt to check the portal:\nhttps://www.kectopikindia.org\nand the
+  official handle @kecindia on Instagram.\n\nBased on the 2026 sessions s
+ o far\, registration is expected late June to early August. It usually o
+ pens in a short window (often only a few days) about 2.5 to 3 months bef
+ ore the exam (18 Oct 2026). Confirm the real dates before relying on the
+ m.\n\nFees: 1200 / 1500 / 2500 (both)\nVenue(s): Pune
+LOCATION:Check kectopikindia.org & @kecindia
+BEGIN:VALARM
+TRIGGER:-P2D
+ACTION:DISPLAY
+DESCRIPTION:Reminder: TOPIK 108 - Check if registration opened (3/3)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:topik108examday-20261018@koreanstudynetwork
+DTSTAMP:20260609T055109Z
+DTSTART;VALUE=DATE:20261018
+DTEND;VALUE=DATE:20261019
+SUMMARY:TOPIK 108 - Exam Day
+DESCRIPTION:TOPIK 108: Exam Day\n\nVenue(s): Pune\nBring your ID proof an
+ d admission or test card. Arrive at least 30 min early.\n\nResult expect
+ ed: 10 Dec 2026
+LOCATION:Pune
+BEGIN:VALARM
+TRIGGER:-P2D
+ACTION:DISPLAY
+DESCRIPTION:Reminder: TOPIK 108 - Exam Day
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:topik108resultout-20261210@koreanstudynetwork
+DTSTAMP:20260609T055109Z
+DTSTART;VALUE=DATE:20261210
+DTEND;VALUE=DATE:20261211
+SUMMARY:TOPIK 108 - Result Out
+DESCRIPTION:TOPIK 108: Result Day\n\nHOW TO CHECK YOUR SCORE:\n1. Visit h
+ ttps://www.topik.go.kr/TWMAIN/TWMAIN0010.do\n2. Switch site language to 
+ English if Korean is hard.\n3. Click Check Your Score on the homepage.\n
+ 4. Enter exam type\, test session\, registration number and DOB\, then S
+ earch.\n5. Click Print Certificate to download your official PDF.\n\nTIP
+ S:\n- Use a laptop or PC\, mobile may break the page.\n- Be patient\, th
+ e site can crash from heavy traffic.\n- If it will not load\, try late a
+ t night or the next day.
+LOCATION:Online - topik.go.kr
+BEGIN:VALARM
+TRIGGER:-P2D
+ACTION:DISPLAY
+DESCRIPTION:Reminder: TOPIK 108 - Result Out
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:topik109checkifregistrationopened13-20260725@koreanstudynetwork
+DTSTAMP:20260609T055109Z
+DTSTART;VALUE=DATE:20260725
+DTEND;VALUE=DATE:20260726
+SUMMARY:TOPIK 109 - Check if registration opened (1/3)
+DESCRIPTION:(!) NOT OFFICIAL. This is a reminder to CHECK only.\n\nRegist
+ ration dates for TOPIK 109 have NOT been announced yet. This event is ju
+ st a prompt to check the portal:\nhttps://www.kectopikindia.org\nand the
+  official handle @kecindia on Instagram.\n\nBased on the 2026 sessions s
+ o far\, registration is expected late July to early September. It usuall
+ y opens in a short window (often only a few days) about 2.5 to 3 months 
+ before the exam (15 Nov 2026). Confirm the real dates before relying on 
+ them.\n\nFees: 1200 / 1500 / 2500 (both)\nVenue(s): Pune
+LOCATION:Check kectopikindia.org & @kecindia
+BEGIN:VALARM
+TRIGGER:-P2D
+ACTION:DISPLAY
+DESCRIPTION:Reminder: TOPIK 109 - Check if registration opened (1/3)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:topik109checkifregistrationopened23-20260815@koreanstudynetwork
+DTSTAMP:20260609T055109Z
+DTSTART;VALUE=DATE:20260815
+DTEND;VALUE=DATE:20260816
+SUMMARY:TOPIK 109 - Check if registration opened (2/3)
+DESCRIPTION:(!) NOT OFFICIAL. This is a reminder to CHECK only.\n\nRegist
+ ration dates for TOPIK 109 have NOT been announced yet. This event is ju
+ st a prompt to check the portal:\nhttps://www.kectopikindia.org\nand the
+  official handle @kecindia on Instagram.\n\nBased on the 2026 sessions s
+ o far\, registration is expected late July to early September. It usuall
+ y opens in a short window (often only a few days) about 2.5 to 3 months 
+ before the exam (15 Nov 2026). Confirm the real dates before relying on 
+ them.\n\nFees: 1200 / 1500 / 2500 (both)\nVenue(s): Pune
+LOCATION:Check kectopikindia.org & @kecindia
+BEGIN:VALARM
+TRIGGER:-P2D
+ACTION:DISPLAY
+DESCRIPTION:Reminder: TOPIK 109 - Check if registration opened (2/3)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:topik109checkifregistrationopened33-20260901@koreanstudynetwork
+DTSTAMP:20260609T055109Z
+DTSTART;VALUE=DATE:20260901
+DTEND;VALUE=DATE:20260902
+SUMMARY:TOPIK 109 - Check if registration opened (3/3)
+DESCRIPTION:(!) NOT OFFICIAL. This is a reminder to CHECK only.\n\nRegist
+ ration dates for TOPIK 109 have NOT been announced yet. This event is ju
+ st a prompt to check the portal:\nhttps://www.kectopikindia.org\nand the
+  official handle @kecindia on Instagram.\n\nBased on the 2026 sessions s
+ o far\, registration is expected late July to early September. It usuall
+ y opens in a short window (often only a few days) about 2.5 to 3 months 
+ before the exam (15 Nov 2026). Confirm the real dates before relying on 
+ them.\n\nFees: 1200 / 1500 / 2500 (both)\nVenue(s): Pune
+LOCATION:Check kectopikindia.org & @kecindia
+BEGIN:VALARM
+TRIGGER:-P2D
+ACTION:DISPLAY
+DESCRIPTION:Reminder: TOPIK 109 - Check if registration opened (3/3)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:topik109examday-20261115@koreanstudynetwork
+DTSTAMP:20260609T055109Z
+DTSTART;VALUE=DATE:20261115
+DTEND;VALUE=DATE:20261116
+SUMMARY:TOPIK 109 - Exam Day
+DESCRIPTION:TOPIK 109: Exam Day\n\nVenue(s): Pune\nBring your ID proof an
+ d admission or test card. Arrive at least 30 min early.\n\nResult expect
+ ed: 22 Dec 2026
+LOCATION:Pune
+BEGIN:VALARM
+TRIGGER:-P2D
+ACTION:DISPLAY
+DESCRIPTION:Reminder: TOPIK 109 - Exam Day
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:topik109resultout-20261222@koreanstudynetwork
+DTSTAMP:20260609T055109Z
+DTSTART;VALUE=DATE:20261222
+DTEND;VALUE=DATE:20261223
+SUMMARY:TOPIK 109 - Result Out
+DESCRIPTION:TOPIK 109: Result Day\n\nHOW TO CHECK YOUR SCORE:\n1. Visit h
+ ttps://www.topik.go.kr/TWMAIN/TWMAIN0010.do\n2. Switch site language to 
+ English if Korean is hard.\n3. Click Check Your Score on the homepage.\n
+ 4. Enter exam type\, test session\, registration number and DOB\, then S
+ earch.\n5. Click Print Certificate to download your official PDF.\n\nTIP
+ S:\n- Use a laptop or PC\, mobile may break the page.\n- Be patient\, th
+ e site can crash from heavy traffic.\n- If it will not load\, try late a
+ t night or the next day.
+LOCATION:Online - topik.go.kr
+BEGIN:VALARM
+TRIGGER:-P2D
+ACTION:DISPLAY
+DESCRIPTION:Reminder: TOPIK 109 - Result Out
+END:VALARM
+END:VEVENT
+END:VCALENDAR
