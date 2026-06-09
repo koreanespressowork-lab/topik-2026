@@ -431,6 +431,12 @@
 const SITE = "https://www.topik.go.kr/TWMAIN/TWMAIN0010.do";
 const REG_SITE = "https://www.kectopikindia.org";
 
+/* hosted subscription feed (upload topik-2026.ics next to index.html) */
+const SUB_HOST = "ksn-india-topik-2026.vercel.app";
+const ICS_FILE = "topik-2026.ics";
+const WEBCAL = "webcal://" + SUB_HOST + "/" + ICS_FILE;
+const GCAL_SUB = "https://calendar.google.com/calendar/render?cid=" + encodeURIComponent(WEBCAL);
+
 const REQUIREMENTS = [
   "Email","Name (as written in ID proof)","Name in Korean (Hangeul)","Gender",
   "Nationality","Date of birth (YYYYMMDD)","Date of birth (in words)","First language",
@@ -554,25 +560,28 @@ function renderCal(){
   const opts=document.getElementById('calOpts');
 
   if(c.bulk){
-    dd.innerHTML=`<span class="cd">${c.events.length} events</span><span class="cd">105th to 109th</span>`;
-    opts.innerHTML=`<button class="copt primary" onclick="calDownload()"><span class="ci">🗓️</span><span>Add all ${c.events.length} dates</span></button>`;
-    foot.textContent="iPhone or Android: tap the file and your calendar adds everything. Mac or Outlook: open the file to import. Google Calendar on web: open Settings, then Import, then pick the file.";
+    dd.innerHTML=`<span class="cd">${c.events.length} dates</span><span class="cd">auto-updating</span>`;
+    opts.innerHTML=
+      `<a class="copt primary" href="${GCAL_SUB}" target="_blank" rel="noopener" onclick="afterPick()"><span class="ci">📅</span><span>Add all to Google Calendar</span></a>`+
+      `<a class="copt" href="${WEBCAL}" onclick="afterPick()"><span class="ci">🍎</span><span>Subscribe on iPhone / Apple</span></a>`+
+      `<button class="copt" onclick="calDownload()"><span class="ci">⬇️</span><span>Download .ics (laptop)</span></button>`;
+    foot.innerHTML="This <b>subscribes</b> you to the schedule, so it stays in your calendar and updates if a date changes. If Google asks, tap “Add”.";
   } else {
     dd.innerHTML=c.events.map(e=>`<span class="cd">${fmt(e.date)}</span>`).join('');
     if(c.events.length===1){
       const e0=c.events[0];
       opts.innerHTML=
         `<a class="copt primary" href="${attr(gcalUrl(e0))}" target="_blank" rel="noopener" onclick="afterPick()"><span class="ci">📅</span><span>Google Calendar</span></a>`+
-        `<a class="copt" href="${attr(outlookUrl(e0))}" target="_blank" rel="noopener" onclick="afterPick()"><span class="ci">📧</span><span>Outlook</span></a>`+
         `<button class="copt" onclick="calDownload()"><span class="ci">🍎</span><span>Apple Calendar</span></button>`+
+        `<a class="copt" href="${attr(outlookUrl(e0))}" target="_blank" rel="noopener" onclick="afterPick()"><span class="ci">📧</span><span>Outlook</span></a>`+
         `<button class="copt" onclick="calDownload()"><span class="ci">⬇️</span><span>Download .ics file</span></button>`;
-      foot.textContent="Google and Outlook open straight in your calendar. Apple and .ics download a file you then open in your calendar app.";
+      foot.innerHTML="On Android, use <b>Google Calendar</b>. Apple and .ics are for iPhone, Mac or Outlook.";
     } else {
       opts.innerHTML=
-        `<button class="copt primary" onclick="calDownload()"><span class="ci">🔔</span><span>Add all ${c.events.length} reminders (.ics)</span></button>`+
-        `<div class="gsub">Or add to Google Calendar one by one:</div>`+
-        `<div class="gchips">`+c.events.map(e=>`<a class="chip" href="${attr(gcalUrl(e))}" target="_blank" rel="noopener" onclick="afterPick()">${fmt(e.date)}</a>`).join('')+`</div>`;
-      foot.textContent="These are reminders to check the portal, since the exact dates are not announced yet.";
+        `<div class="gsub">Add each reminder to Google Calendar:</div>`+
+        `<div class="gchips">`+c.events.map(e=>`<a class="chip" href="${attr(gcalUrl(e))}" target="_blank" rel="noopener" onclick="afterPick()">${fmt(e.date)}</a>`).join('')+`</div>`+
+        `<button class="copt" style="margin-top:13px" onclick="calDownload()"><span class="ci">⬇️</span><span>Or download all ${c.events.length} as .ics</span></button>`;
+      foot.textContent="These remind you to check the portal, since the exact dates are not announced yet.";
     }
   }
   document.getElementById('calModal').classList.add('show');
